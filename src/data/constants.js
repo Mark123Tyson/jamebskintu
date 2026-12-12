@@ -271,6 +271,13 @@ export const publications = [
   },
   {
     year: "2026",
+    title: "Uganda can lead on climate, food",
+    publisher: "New Vision (opinion), 24 November 2026 · on COP31 and turning Uganda's climate and food-security commitments into delivery",
+    type: "Op-Ed",
+    accent: C.teal,
+  },
+  {
+    year: "2026",
     title: "Uganda's sugarcane boom leaves families hungry: what needs to change",
     publisher: "The Conversation (Africa edition), October 2026 · republished by allAfrica and Phys.org",
     type: "Article",
