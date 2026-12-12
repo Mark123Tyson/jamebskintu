@@ -40,6 +40,25 @@ function Head({ n, label, title, intro }) {
   );
 }
 
+function ThemeToggle() {
+  const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || "light");
+  const flip = () => {
+    const next = theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("theme", next); } catch (e) { /* storage unavailable */ }
+    setTheme(next);
+  };
+  return (
+    <button className="theme-toggle" onClick={flip} aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"} title={theme === "dark" ? "Light mode" : "Dark mode"}>
+      {theme === "dark" ? (
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor" /><g stroke="currentColor" strokeWidth="2" strokeLinecap="round">{[0,45,90,135,180,225,270,315].map((a) => <line key={a} x1="12" y1="2.5" x2="12" y2="4.8" transform={`rotate(${a} 12 12)`} />)}</g></svg>
+      ) : (
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor" /></svg>
+      )}
+    </button>
+  );
+}
+
 function Nav() {
   const [open, setOpen] = useState(false);
   const [solid, setSolid] = useState(false);
@@ -51,14 +70,17 @@ function Nav() {
   return (
     <nav className={`nav${solid ? " solid" : ""}`}>
       <a href="#home" className="brand">Dr James <em>Kintu</em></a>
-      <button className="burger" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
-        <span /><span /><span />
-      </button>
-      <ul className={open ? "open" : ""}>
-        {NAV.map(([l, id]) => (
-          <li key={id}><a href={`#${id}`} onClick={() => setOpen(false)}>{l}</a></li>
-        ))}
-      </ul>
+      <div className="nav-actions">
+        <ul className={open ? "open" : ""}>
+          {NAV.map(([l, id]) => (
+            <li key={id}><a href={`#${id}`} onClick={() => setOpen(false)}>{l}</a></li>
+          ))}
+        </ul>
+        <ThemeToggle />
+        <button className="burger" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>
+          <span /><span /><span />
+        </button>
+      </div>
     </nav>
   );
 }
