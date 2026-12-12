@@ -54,7 +54,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; col
 .btn.ghost:hover { border-color: var(--wine); color: var(--wine); }
 .hero-photo { justify-self: center; width: min(360px, 100%); }
 .hero-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 15%;
-  border-radius: 999px 999px 18px 18px; box-shadow: 0 0 0 8px #fff, 0 0 0 9px #d9d1c3, 0 30px 50px -28px rgba(22,34,58,.55); }
+  border-radius: 6px; box-shadow: 0 0 0 8px #fff, 0 0 0 9px #d9d1c3, 18px 18px 0 9px rgba(110,31,47,.12), 0 30px 50px -28px rgba(22,34,58,.55); }
 .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 64px; }
 .stat { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--wine); border-radius: 0 0 12px 12px; padding: 22px 24px; }
 .stat strong { display: block; font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: var(--navy); margin-bottom: 6px; }
@@ -155,8 +155,8 @@ blockquote { font-family: var(--serif); font-style: italic; font-size: 1.55rem; 
 .com { border-left: 3px solid var(--wine); border-radius: 0 12px 12px 0; }
 
 /* contact */
-.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px; align-items: start; }
-.contact-list { display: grid; gap: 14px; }
+.contact-grid { display: block; }
+.contact-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .contact-item { display: grid; gap: 2px; padding: 18px 22px; border: 1px solid var(--line); border-left: 3px solid var(--navy); border-radius: 0 12px 12px 0; background: var(--paper); color: inherit; text-decoration: none; transition: border-color .2s, transform .2s; }
 a.contact-item:hover { border-left-color: var(--wine); transform: translateX(4px); }
 .ci-type { color: var(--wine); font-size: .85rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
@@ -206,7 +206,7 @@ a.contact-item:hover { border-left-color: var(--wine); transform: translateX(4px
   .grid.two { grid-template-columns: 1fr; }
   .grid.three > * { flex-basis: 100%; }
   .certs { grid-template-columns: 1fr; gap: 24px; }
-  .form .row { grid-template-columns: 1fr; }
+  .contact-list { grid-template-columns: 1fr; }
   .sec-head { text-align: center; margin-inline: auto; }
   .sec-head .sec-label, .sec-intro { text-align: center; }
   .sec-head h2::after { margin-inline: auto; }

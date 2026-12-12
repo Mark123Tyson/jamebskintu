@@ -295,14 +295,6 @@ function linkFor(c) {
 }
 
 function Contact() {
-  // The site has no mail server, so the form opens the visitor's email app with the message filled in.
-  const send = (e) => {
-    e.preventDefault();
-    const f = new FormData(e.currentTarget);
-    const subject = encodeURIComponent(`Website enquiry from ${f.get("name")}`);
-    const body = encodeURIComponent(`${f.get("message")}\n\n${f.get("name")} · ${f.get("email")}`);
-    window.location.href = `mailto:jamesbkintu@gmail.com?subject=${subject}&body=${body}`;
-  };
   return (
     <section id="contact" className="band white">
       <div className="wrap">
@@ -322,16 +314,6 @@ function Contact() {
               );
             })}
           </div>
-          <form className="card form" onSubmit={send}>
-            <h3>Send a message</h3>
-            <div className="row">
-              <input name="name" type="text" placeholder="Your name" required />
-              <input name="email" type="email" placeholder="Your email" required />
-            </div>
-            <textarea name="message" rows={5} placeholder="Your message" required />
-            <button className="btn" type="submit">Send message</button>
-            <p className="form-note">Opens your email app with the message ready to send.</p>
-          </form>
         </div>
       </div>
     </section>
