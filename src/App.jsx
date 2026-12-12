@@ -228,7 +228,8 @@ function Research() {
         </div>
         <figure className="thesis">
           <p className="thesis-label">Doctoral research</p>
-          <blockquote>"The Governance of Intensive Sugarcane-Growing and Climate Change for Sustainable Food Security in the Busoga Region of Eastern Uganda"</blockquote>
+          <blockquote>"Governing Climate Change for Sustainable Food Security in the Busoga Region of Uganda"</blockquote>
+          <p className="thesis-link"><a href="https://scholarworks.umb.edu/doctoral_dissertations/1210" target="_blank" rel="noreferrer">Read the dissertation on ScholarWorks →</a></p>
           <figcaption>University of Massachusetts Boston · PhD conferred May 2026 · Fueled by tackling the paradox of food insecurity in a region with fertile soils and a supportive environment.</figcaption>
         </figure>
       </div>
@@ -246,8 +247,9 @@ function Publications() {
           {publications.map((p) => (
             <article key={p.title} className="card pub">
               <p className="pub-meta"><span className="year">{p.year}</span><span className="type">{p.type}</span></p>
-              <h3>{p.title}</h3>
+              <h3>{p.link ? <a href={p.link} target="_blank" rel="noreferrer">{p.title}</a> : p.title}</h3>
               <p className="pub-src">{p.publisher}</p>
+              {p.link && <a className="pub-read" href={p.link} target="_blank" rel="noreferrer">Read →</a>}
             </article>
           ))}
         </div>

@@ -147,7 +147,7 @@ export const timeline = [
 
 // ── EDUCATION ──
 export const education = [
-  { year: "2020–2026", degree: "PhD — Global Governance & Human Security",    inst: "University of Massachusetts Boston, USA",         accent: C.navyLight, note: "Dissertation: The Governance of Intensive Sugarcane-Growing and Climate Change for Sustainable Food Security in the Busoga Region of Eastern Uganda" },
+  { year: "2020–2026", degree: "PhD — Global Governance & Human Security",    inst: "University of Massachusetts Boston, USA",         accent: C.navyLight, note: "Dissertation: Governing Climate Change for Sustainable Food Security in the Busoga Region of Uganda" },
   { year: "2024",      degree: "Post-Master's Credential — Global Governance & Human Security", inst: "University of Massachusetts Boston, USA", accent: C.blueMid, note: "Earned en route to the PhD" },
   { year: "2014–2016", degree: "MBA — Business Administration",                       inst: "ESAMI, Arusha, Tanzania",                         accent: C.gold      },
   { year: "2002–2005", degree: "MA — Public Administration & Management",             inst: "Makerere University, Kampala, Uganda",            accent: C.teal      },
@@ -263,15 +263,32 @@ export const projects = [
 export const publications = [
   {
     year: "2026",
-    title: "The Governance of Intensive Sugarcane-Growing and Climate Change for Sustainable Food Security in the Busoga Region of Eastern Uganda",
-    publisher: "PhD Dissertation — University of Massachusetts Boston · Global Governance & Human Security",
+    title: "Governing Climate Change for Sustainable Food Security in the Busoga Region of Uganda",
+    publisher: "PhD Dissertation — University of Massachusetts Boston · ScholarWorks (Doctoral Dissertations, No. 1210), open access",
     type: "Dissertation",
     accent: C.navyLight,
+    link: "https://scholarworks.umb.edu/doctoral_dissertations/1210",
+  },
+  {
+    year: "2026",
+    title: "Uganda's sugarcane boom leaves families hungry: what needs to change",
+    publisher: "The Conversation (Africa edition), October 2026 · republished by allAfrica and Phys.org",
+    type: "Article",
+    accent: C.teal,
+    link: "https://theconversation.com/ugandas-sugarcane-boom-leaves-families-hungry-what-needs-to-change-292312",
+  },
+  {
+    year: "2026",
+    title: "Unenforced Rules in Uganda's Sugar Sector: Food Insecurity and Climate Change",
+    publisher: "New Security Beat — Wilson Center Environmental Change and Security Program, August 2026",
+    type: "Article",
+    accent: C.teal,
+    link: "https://www.newsecuritybeat.org/2026/08/unenforced-rules-in-ugandas-sugar-sector-food-insecurity-and-climate-change/",
   },
   {
     year: "2026",
     title: "From Policy Ambition to Household Reality",
-    publisher: "Conference Paper — AAPAM Roundtable",
+    publisher: "Conference Paper — 45th AAPAM Annual Roundtable Conference, Maseru, Lesotho, December 2026 · accepted after double-blind peer review",
     type: "Conference Paper",
     accent: C.gold,
   },
