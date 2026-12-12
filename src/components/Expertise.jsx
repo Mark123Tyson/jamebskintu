@@ -53,7 +53,7 @@ export default function Expertise() {
         display: "grid", 
         gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", 
         gap: "2px", 
-        background: "#e5e5e5", 
+        background: "transparent", 
         width: "100%",
         maxWidth: "1400px",
         margin: "0 auto" 

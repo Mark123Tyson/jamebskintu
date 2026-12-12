@@ -2,12 +2,12 @@ import { C, publications } from "../data/constants";
 import SectionLabel from "./SectionLabel";
 
 const typeColors = {
-  "Book":             { bg: "rgba(29,78,216,0.1)",  color: "#1d4ed8" },
-  "Research Article": { bg: "rgba(13,148,136,0.1)", color: "#0d9488" },
-  "Policy Briefs":    { bg: "rgba(245,158,11,0.1)", color: "#d97706" },
-  "Thesis":           { bg: "rgba(220,38,38,0.09)", color: "#dc2626" },
-  "Dissertation":     { bg: "rgba(37,99,235,0.1)",  color: "#2563eb" },
-  "Conference Paper": { bg: "rgba(245,158,11,0.1)", color: "#d97706" },
+  "Book":             { bg: "rgba(22,34,58,0.08)",  color: "#16223a" },
+  "Research Article": { bg: "rgba(139,42,62,0.1)", color: "#8b2a3e" },
+  "Policy Briefs":    { bg: "rgba(168,145,106,0.15)", color: "#7a6544" },
+  "Thesis":           { bg: "rgba(110,31,47,0.08)", color: "#6e1f2f" },
+  "Dissertation":     { bg: "rgba(59,91,140,0.1)",  color: "#3b5b8c" },
+  "Conference Paper": { bg: "rgba(168,145,106,0.15)", color: "#7a6544" },
 };
 
 export default function Publications() {
@@ -60,12 +60,12 @@ export default function Publications() {
         justifyContent: "center"
       }}>
         {publications.map((p, i) => {
-          const tc = typeColors[p.type] || { bg: "rgba(13,148,136,0.1)", color: C.teal };
+          const tc = typeColors[p.type] || { bg: "rgba(139,42,62,0.1)", color: C.teal };
           return (
             <div key={i} style={{
               background: C.cream, 
               borderRadius: 6,
-              border: `1px solid rgba(13,148,136,0.15)`,
+              border: `1px solid rgba(139,42,62,0.15)`,
               padding: 32, 
               position: "relative", 
               overflow: "hidden",

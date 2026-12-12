@@ -2,16 +2,16 @@ import { C } from "../data/constants";
 
 const styles = {
   footer: {
-    background: "#030d1a",
+    background: "#0b1222",
     color: "rgba(255,255,255,0.4)",
     textAlign: "center",
     padding: "32px 5vw",
     fontSize: 14,
-    borderTop: `1px solid rgba(13,148,136,0.2)`,
+    borderTop: `1px solid rgba(139,42,62,0.2)`,
   },
   divider: {
     width: 40, height: 1,
-    background: "rgba(13,148,136,0.25)",
+    background: "rgba(139,42,62,0.25)",
     margin: "14px auto",
   },
   devLink: {

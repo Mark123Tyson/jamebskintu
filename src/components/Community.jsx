@@ -51,7 +51,7 @@ export default function Community() {
         {community.map((item, i) => (
           <div key={i} style={{
             background: "rgba(255,255,255,0.04)", // Slightly softer background
-            border: `1px solid rgba(163,238,224,0.1)`,
+            border: `1px solid rgba(231,220,203,0.1)`,
             borderRadius: 6, 
             padding: "40px 32px",
             display: "flex", 

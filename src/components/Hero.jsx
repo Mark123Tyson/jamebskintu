@@ -7,7 +7,7 @@ function HeroPhoto() {
     <div id="home" style={{
       display: "flex", flexDirection: "column", alignItems: "center",
       paddingTop: 110, paddingBottom: 56,
-      background: `linear-gradient(160deg, ${C.navy} 0%, #0a1f3d 55%, #030d1a 100%)`,
+      background: `linear-gradient(160deg, ${C.navy} 0%, #141f36 55%, #0b1222 100%)`,
       position: "relative", overflow: "hidden",
     }}>
       {/* Decorative rings */}
@@ -16,7 +16,7 @@ function HeroPhoto() {
           position: "absolute", top: 50 + i * 30, left: "50%",
           transform: "translateX(-50%)",
           width: size, height: size, borderRadius: "50%",
-          border: `1px solid rgba(13,148,136,${[0.12, 0.08, 0.05][i]})`,
+          border: `1px solid rgba(139,42,62,${[0.12, 0.08, 0.05][i]})`,
           pointerEvents: "none",
         }} />
       ))}
@@ -29,7 +29,7 @@ function HeroPhoto() {
         borderRadius: "50%",
         border: `5px solid ${C.teal}`,
         overflow: "hidden", marginBottom: 32,
-        boxShadow: `0 0 0 10px rgba(13,148,136,0.12), 0 20px 60px rgba(0,0,0,0.5)`,
+        boxShadow: `0 0 0 10px rgba(139,42,62,0.12), 0 20px 60px rgba(0,0,0,0.5)`,
       }}>
         <img
           src="/images/profile.jpg"
@@ -90,11 +90,11 @@ function HeroPhoto() {
           textDecoration: "none", letterSpacing: "0.04em",
           transition: "background 0.2s, transform 0.15s",
         }}
-          onMouseEnter={e => { e.currentTarget.style.background = "#0f9d8a"; e.currentTarget.style.transform = "translateY(-2px)"; }}
+          onMouseEnter={e => { e.currentTarget.style.background = "#6e1f2f"; e.currentTarget.style.transform = "translateY(-2px)"; }}
           onMouseLeave={e => { e.currentTarget.style.background = C.teal; e.currentTarget.style.transform = "translateY(0)"; }}
         >Get in Touch</a>
         <a href="#experience" style={{
-          border: `1px solid rgba(163,238,224,0.4)`,
+          border: `1px solid rgba(231,220,203,0.4)`,
           color: "rgba(255,255,255,0.85)",
           padding: "15px 38px", borderRadius: 3,
           fontSize: "clamp(14px, 2vw, 16px)",
@@ -102,7 +102,7 @@ function HeroPhoto() {
           transition: "border-color 0.2s, color 0.2s",
         }}
           onMouseEnter={e => { e.currentTarget.style.borderColor = C.tealLight; e.currentTarget.style.color = C.tealLight; }}
-          onMouseLeave={e => { e.currentTarget.style.borderColor = "rgba(163,238,224,0.4)"; e.currentTarget.style.color = "rgba(255,255,255,0.85)"; }}
+          onMouseLeave={e => { e.currentTarget.style.borderColor = "rgba(231,220,203,0.4)"; e.currentTarget.style.color = "rgba(255,255,255,0.85)"; }}
         >View Experience</a>
       </div>
     </div>
@@ -113,7 +113,7 @@ function HeroStats() {
   useViewport();
   return (
     <div className="stats-grid" style={{
-      background: `linear-gradient(160deg, ${C.navy} 0%, #0a1f3d 55%, #030d1a 100%)`,
+      background: `linear-gradient(160deg, ${C.navy} 0%, #141f36 55%, #0b1222 100%)`,
       padding: "0 5vw 80px",
       display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 20,
     }}>

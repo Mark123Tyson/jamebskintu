@@ -4,7 +4,7 @@ html { scroll-behavior: smooth; }
 
 body {
   font-family: 'Inter', system-ui, sans-serif;
-  background: #071c33;
+  background: #0f182b;
   color: #e2e8f0;
   line-height: 1.7;
   font-size: 16px;
@@ -36,4 +36,24 @@ body {
   body              { font-size: 16px; }
   h2                { font-size: 28px !important; }
   section           { padding: 56px 4vw !important; }
+}
+
+/* ── BALANCED GRIDS: rows that don't fill are centred instead of leaving gaps ── */
+.expertise-grid, .projects-grid, .pub-grid, .community-grid, .edu-grid, .contact-grid {
+  display: flex !important; flex-wrap: wrap; justify-content: center;
+}
+.projects-grid, .pub-grid, .edu-grid, .community-grid, .contact-grid { gap: 24px !important; }
+.expertise-grid { gap: 0 !important; }
+.projects-grid > *, .pub-grid > *, .edu-grid > * { flex: 0 1 calc((100% - 48px) / 3); min-width: 0; }
+.expertise-grid > * { flex: 0 1 calc(100% / 3); min-width: 0; }
+.community-grid > *, .contact-grid > * { flex: 0 1 calc((100% - 24px) / 2); min-width: 0; }
+.contact-card { transition: border-color .2s, transform .2s; }
+.contact-card[href]:hover { border-color: rgba(231,220,203,.45) !important; transform: translateY(-3px); }
+@media (max-width: 900px) {
+  .projects-grid > *, .pub-grid > *, .edu-grid > * { flex-basis: calc((100% - 24px) / 2); }
+  .expertise-grid > * { flex-basis: 50%; }
+}
+@media (max-width: 600px) {
+  .projects-grid > *, .pub-grid > *, .edu-grid > *, .expertise-grid > *,
+  .community-grid > *, .contact-grid > * { flex-basis: 100%; }
 }

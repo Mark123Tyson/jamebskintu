@@ -5,7 +5,7 @@ const paragraphs = [
   "Dr James Kintu is an experienced leader based in Kampala, Uganda, with over 20 years of transformative experience in public service, governance, international development, and academia. He holds a PhD in Global Governance and Human Security from the University of Massachusetts Boston (conferred May 2026), and his career is dedicated to promoting Uganda's nation-building through inclusive, evidence-based solutions, focusing on climate change governance and gender-inclusive food security.",
   "He has held influential roles across the Ugandan government, UN-funded programs, World Bank and AfDB consultancies, and academic positions — leading multi-million-dollar reforms in health equity, youth empowerment, and sustainable development. In 2026, he received the Ubuntu Recognition Award and the Ubuntu African Scholars Student Research Award from UMass Boston's Africa Scholars Forum.",
   "Rooted in Amartya Sen's Capability Approach, his work combines global best practices with local realities to foster stakeholder collaboration and measurable outcomes. He co-founded Bukanga United for Development Action to mentor remote students in Luuka — especially girls — and has served as Youth Secretary and Fathers' Union Chair in Mukono's Kiwanga parishes.",
-  "As of 2026, he is available for high-impact contract-based roles in public administration, development, consultancy, or academia — with a passion for serving humanity worldwide.",
+  "Since 2026 he has led Heron Consults Company Limited as Director and Lead Consultant, providing governance, public policy, institutional reform and development consultancy, while remaining open to contract-based roles in public administration, development and academia.",
 ];
 
 export default function About() {
@@ -55,7 +55,7 @@ export default function About() {
                 "Empowering individuals and communities with the skills, freedom, and agency to create and lead lives they value most."
               </blockquote>
             )}
-            <p style={{ marginBottom: 20, textAlign: "center", fontSize: 16, color: C.inkMid, lineHeight: 1.9 }}>{p}</p>
+            <p style={{ marginBottom: 20, textAlign: "justify", hyphens: "auto", fontSize: 17, color: C.inkMid, lineHeight: 1.85 }}>{p}</p>
           </div>
         ))}
       </div>
@@ -110,7 +110,7 @@ export default function About() {
         <div style={{ 
           flex: "1 1 450px", 
           background: C.paper, 
-          border: `1px solid rgba(13,148,136,0.2)`, 
+          border: `1px solid rgba(139,42,62,0.2)`, 
           padding: 40, 
           borderRadius: 4,
           display: "flex",
@@ -139,9 +139,9 @@ export default function About() {
         {/* Certifications Card (Spans Full Width) */}
         <div style={{ 
           flex: "1 1 100%", 
-          maxWidth: "930px", 
+          maxWidth: "100%", 
           background: C.paper, 
-          border: `1px solid rgba(13,148,136,0.2)`, 
+          border: `1px solid rgba(139,42,62,0.2)`, 
           padding: 40, 
           borderRadius: 4
         }}>
@@ -185,7 +185,7 @@ export default function About() {
           <h2 style={{ fontFamily: "Playfair Display, serif", fontSize: "clamp(28px,4vw,44px)", fontWeight: 700, color: C.ink }}>Academic Foundation</h2>
         </div>
         
-        <div style={{ 
+        <div className="edu-grid" style={{ 
           display: "grid", 
           gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", 
           gap: 24,
@@ -195,7 +195,7 @@ export default function About() {
           {education.map((e, i) => (
             <div key={i} style={{ 
               background: C.paper,
-              border: `1px solid rgba(13,148,136,0.2)`, 
+              border: `1px solid rgba(139,42,62,0.2)`, 
               borderRadius: 4, 
               padding: 40, 
               position: "relative", 

@@ -2,11 +2,11 @@ import { C, timeline, projects } from "../data/constants";
 import SectionLabel from "./SectionLabel";
 
 function dotLabelColor(dot) {
-  if (dot === C.teal)      return "#5eead4";
-  if (dot === C.navyLight) return "#93c5fd";
-  if (dot === C.red)       return "#fca5a5";
+  if (dot === C.teal)      return "#e7dccb";
+  if (dot === C.navyLight) return "#cdd6e6";
+  if (dot === C.red)       return "#d99aa7";
   if (dot === C.gold)      return C.goldLight;
-  if (dot === C.blueMid)   return "#a5b4fc";
+  if (dot === C.blueMid)   return "#cdd6e6";
   return C.tealLight;
 }
 
@@ -64,7 +64,7 @@ export default function Career() {
           top: 0, 
           bottom: 0, 
           width: 1, 
-          background: `linear-gradient(to bottom, ${C.teal}, rgba(13,148,136,0.1))` 
+          background: `linear-gradient(to bottom, ${C.teal}, rgba(139,42,62,0.1))` 
         }} />
         
         {timeline.map((item, i) => (
@@ -153,7 +153,7 @@ export default function Career() {
           }}>
             <div style={{ 
               fontSize: 11, 
-              color: p.accent, 
+              color: p.accent === C.red || p.accent === C.teal ? "#d99aa7" : p.accent === C.gold ? C.goldLight : p.accent === C.navyLight || p.accent === C.blueMid || p.accent === C.blue ? C.blueLight : p.accent, 
               fontWeight: 700, 
               letterSpacing: "0.1em", 
               textTransform: "uppercase", 

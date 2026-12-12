@@ -47,7 +47,7 @@ export default function Research() {
               background: C.paper,
               marginBottom: 16,
               borderRadius: 4,
-              border: `1px solid rgba(13,148,136,0.15)`,
+              border: `1px solid rgba(139,42,62,0.15)`,
               padding: "30px 24px",
               display: "flex",
               flexDirection: "column",
@@ -73,7 +73,7 @@ export default function Research() {
               fontSize: 15,
               color: C.inkMid,
               lineHeight: 1.85,
-              textAlign: "center", // Changed from justify to center
+              textAlign: "justify", hyphens: "auto",
               maxWidth: "600px"
             }}>
               {r.body}
@@ -99,7 +99,7 @@ export default function Research() {
           fontWeight: 600, 
           letterSpacing: "0.2em", 
           textTransform: "uppercase", 
-          color: C.teal, 
+          color: "#d99aa7", 
           marginBottom: 12 
         }}>
           Doctoral Research

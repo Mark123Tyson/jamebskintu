@@ -81,7 +81,7 @@ export default function Navbar({ activeSection }) {
         style={{
           display: "none",
           background: "none",
-          border: `1px solid rgba(163,238,224,0.35)`,
+          border: `1px solid rgba(231,220,203,0.35)`,
           borderRadius: 6, cursor: "pointer",
           color: C.tealLight, fontSize: 28, lineHeight: 1,
           zIndex: 1, width: 52, height: 52,
@@ -99,7 +99,7 @@ export default function Navbar({ activeSection }) {
           top: navHeight, // Dynamic anchor so it sits flush under the new bar
           left: 0, right: 0,
           background: C.navy,
-          borderTop: `1px solid rgba(163,238,224,0.2)`,
+          borderTop: `1px solid rgba(231,220,203,0.2)`,
           borderBottom: `2px solid ${C.teal}`,
           padding: "8px 6vw 12px",
           display: "flex", flexDirection: "column", gap: 0,

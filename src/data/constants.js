@@ -3,22 +3,22 @@ export const C = {
   ink:        "#0f172a",
   inkMid:     "#334155",
   inkLight:   "#64748b",
-  paper:      "#f8fafc",
-  cream:      "#f1f5f9",
-  navy:       "#003366",
-  navyMid:    "#1e3a5f",
-  navyLight:  "#2563eb",
-  blue:       "#1d4ed8",
-  blueMid:    "#3b82f6",
-  blueLight:  "#bfdbfe",
-  red:        "#dc2626",
-  redMid:     "#ef4444",
-  redLight:   "#fee2e2",
-  teal:       "#0d9488",
-  tealLight:  "#a3eee0",
+  paper:      "#f8f6f1",
+  cream:      "#eeebe5",
+  navy:       "#16223a",
+  navyMid:    "#22314f",
+  navyLight:  "#3b5b8c",
+  blue:       "#2d3d5e",
+  blueMid:    "#5a73a0",
+  blueLight:  "#cdd6e6",
+  red:        "#6e1f2f",
+  redMid:     "#9b3a4e",
+  redLight:   "#f3e3e6",
+  teal:       "#8b2a3e",
+  tealLight:  "#e7dccb",
   white:      "#ffffff",
-  gold:       "#f59e0b",
-  goldLight:  "#fde68a",
+  gold:       "#a8916a",
+  goldLight:  "#efe6d2",
 };
 
 // ── NAV LINKS ──
@@ -80,6 +80,13 @@ export const expertise = [
 
 // ── CAREER TIMELINE ──
 export const timeline = [
+  {
+    period: "Aug 2026 — Present",
+    role: "Director & Lead Consultant",
+    org: "Heron Consults Company Limited · Mukono, Uganda",
+    desc: "Leads a governance, public policy, institutional reform and development consultancy serving government ministries, local governments, development partners and institutions.",
+    dot: C.red,
+  },
   {
     period: "2022 — Present",
     role: "Associate Consultant / Lecturer",
@@ -333,4 +340,5 @@ export const contacts = [
   { icon: "✉️", type: "Email",    val: "jamesbkintu@gmail.com",                    sub: null,                              bg: C.navy    },
   { icon: "💼", type: "LinkedIn", val: "james-kintu-b46960aa",                     sub: "linkedin.com/in/james-kintu-b46960aa", bg: C.navyLight },
   { icon: "📮", type: "Address",  val: "P.O. Box 554, Mukono",                      sub: "Kampala, Uganda",                 bg: C.teal    },
+  { icon: "🏛️", type: "Consultancy", val: "Heron Consults",                        sub: "heron-consults.vercel.app",       bg: C.red, href: "https://heron-consults.vercel.app" },
 ];
